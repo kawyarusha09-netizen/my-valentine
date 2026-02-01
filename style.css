@@ -1,0 +1,77 @@
+body {
+    background-color: #ffe6e6; /* Light pink background */
+    font-family: 'Arial', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    max-width: 500px;
+}
+
+h1 {
+    color: #ff4d4d;
+    margin-bottom: 20px;
+}
+
+#typing-text {
+    font-size: 24px;   /* Makes the text bigger */
+    color: #333;       /* Dark grey color */
+    font-weight: bold; /* Makes it bold */
+    margin-top: 20px;
+    min-height: 30px;  /* Keeps space ready so layout doesn't jump */
+}
+
+
+.cat-img {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.buttons {
+    margin-top: 20px;
+    position: relative; /* Important for the moving button logic */
+}
+
+button {
+    font-size: 18px;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    margin: 10px;
+    transition: transform 0.2s;
+}
+
+#yes-btn {
+    background-color: #ff4d4d;
+    color: white;
+    font-weight: bold;
+}
+
+#yes-btn:hover {
+    background-color: #ff3333;
+    transform: scale(1.1);
+}
+
+#no-btn {
+    background-color: #e0e0e0;
+    color: #333;
+    position: absolute; /* Allows the button to move freely */
+}
+
+.shy-text {
+    font-size: 12px;
+    color: #888;
+    margin-top: 50px;
+}
